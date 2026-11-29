@@ -136,6 +136,9 @@ vcount/store.py         database, events.jsonl, events.log and crops
 * `w600k\_mbf.onnx` (InsightFace `buffalo\_s`): InsightFace's pretrained models are available for **non-commercial research purposes only**. See https://github.com/deepinsight/insightface#license.
 * `yolov8n-face.onnx`: YOLOv8-face by derronqi (https://github.com/derronqi/yolov8-face), GPL-3.0, built on Ultralytics YOLOv8 (AGPL-3.0). The ONNX export comes from https://github.com/hpc203/yolov8-face-landmarks-opencv-dnn.
 
+## Demo Video
+
+[Watch the project demonstration](https://drive.google.com/file/d/1n4lA5ATqMMB2ii0fE_nDRYHUjXCV1p3g/view?usp=sharing)
 
 
 
