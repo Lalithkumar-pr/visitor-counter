@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model files (download separately)
+models/
+
+# Input videos
+data/
+
+# Generated benchmark outputs
+out/
+out_*/
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+
+# Environment variables
+.env
